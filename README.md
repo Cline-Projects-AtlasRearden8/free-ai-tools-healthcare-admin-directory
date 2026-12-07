@@ -8,24 +8,16 @@
 
 *Copyright (c) 2026 Asdale Dynamics, LLC*
 
----
+--- 
 
-## Usage
+## Quick Start
 
-Copy-paste these commands to get started:
+| Command | Description |
+|---|---|
+| `python3 -m ascale_tools --list` | List all available tools |
+| `python3 -m ascale_tools --render '{"patient_notes": "..."}'` | Render a prompt template |
 
-```bash
-# List all available tools
-python3 -m ascale_tools --list
-
-# Render a shift handover prompt with sample data
-python3 -m ascale_tools --render '{"patient_notes": "Patient A post-op day 2, stable. Patient B new prescription Lisinopril 10mg daily."}'
-
-# Render an insurance appeal prompt
-python3 -m ascale_tools --render '{"appeal_input": "Patient X, denied claim CPT 99214, reason: lack of medical necessity. Justification: patient has chronic condition requiring ongoing treatment."}'
-```
-
----
+--- 
 
 ## Directory Overview
 
@@ -67,9 +59,9 @@ Prompt templates for optimizing healthcare staff schedules. Works offline with a
   - *Tool:* [Ollama GPT4All](https://github.com/abetlen/ollama-gpt4all)
   - *Local-only:* Yes | *HIPAA-compliant:* Yes
 
----
+--- 
 
-## Why This Directory Wins
+## Why This Directory
 
 - **Offline-first:** All tools work with local LLMs only. Patient data never leaves your device — critical for HIPAA compliance.
 - **Beginner-friendly:** Ready-to-copy prompt templates require no coding skill. Copy, paste, and run with your local LLM.
@@ -77,7 +69,7 @@ Prompt templates for optimizing healthcare staff schedules. Works offline with a
 - **Category-specific:** Organized by concrete healthcare administration tasks, not generic AI prompts.
 - **Privacy-preserving:** By design, no sensitive patient data is ever transmitted to cloud APIs.
 
----
+--- 
 
 ## Local LLM Setup (Copy-Paste)
 
@@ -101,7 +93,8 @@ ollama pull mistral
 1. Download from [lmstudio.ai](https://lmstudio.ai)
 2. Install and open the app
 3. Search "Llama 2" or "Mistral" in the model browser
-4. Click "Download" and start using prompts from this directory
+4. Click "Download" -- models are typically 5-10GB
+5. Once downloaded, select the model and click "Load"
 
 ### llama.cpp
 
@@ -114,7 +107,7 @@ make
 # Or use pre-built binaries from the releases page
 ```
 
----
+--- 
 
 ## Privacy & HIPAA Compliance
 
@@ -126,15 +119,15 @@ All tools in this directory are designed with privacy as the default:
 
 The guide is education-only and does not provide medical advice. Always verify AI-generated content with clinical standards and facility protocols.
 
----
+--- 
 
 ## Documentation References
 
-- [Getting Started Guide](docs/getting-started.md) — 1000+ words, setup and local LLM installation
-- [Privance & Compliance Guide](docs/privacy-guide.md) — 1000+ words, HIPAA considerations and local-first workflows
-- [Contributing & Updates](docs/contributing.md) — 500+ words, how to add new tools and keep the directory current
+- [Getting Started Guide](docs/getting-started.md) — Installation, setup, task-specific walkthroughs
+- [Privacy & Compliance Guide](docs/privacy-guide.md) — HIPAA considerations and local-first workflows
+- [Contributing & Updates](docs/contributing.md) — How to add new tools and keep the directory current
 
----
+--- 
 
 ## License
 
